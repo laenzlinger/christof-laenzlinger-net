@@ -15,5 +15,6 @@ repos:
         args:
           - -c
           - |
-            hugo --quiet --gc
-            htmltest
+            set -e
+            mise x -- hugo --quiet --gc
+            mise x -- htmltest
