@@ -30,14 +30,9 @@ without distribution-upgrade migrations.
 
 ## Multi-Machine Setup
 
-I run the same environment on two machines:
-
-- **gibson** — ThinkPad X1 Carbon Gen 12 (Intel, daily driver)
-- **fender** — MacBook Pro 16" M1 (Apple Silicon via [Asahi ALARM](/projects/software/asahi-alarm-encrypted/))
-
-All configuration lives in a single [chezmoi](https://www.chezmoi.io) dotfiles repository.
+I run the same environment on all my machines. All configuration lives in a single [chezmoi](https://www.chezmoi.io) dotfiles repository.
 Machine-specific differences — package lists, display scaling, kernel — are handled via
-templates. A change made on one machine is a `git pull` away on the other.
+templates. A change made on one machine is a `git pull` away on the others.
 
 This reproducibility is the point. If a machine dies tomorrow, I can have my full environment
 running on new hardware in under an hour.
